@@ -52,8 +52,10 @@ export function baseRates(rows) { const o = {}; for (const k of KEYS) { let n = 
 // Ranking: reward a pick for being likely AND for telling us more than the league average does,
 // so "Over 0.5 goals"-style filler never wins.
 export const info = (p, b) => p * Math.log(p / b) + (1 - p) * Math.log((1 - p) / (1 - b));
+// Shots on target are the most predictable option but fewer bookmakers offer them, so they need a bigger lead to be the main pick.
+export const WEIGHT = { shots: 0.55 };
 export function pick(P, base, { min = 0.6, max = 0.9 } = {}) {
-  const c = KEYS.filter((k) => P[k] >= min && P[k] <= max && P[k] > base[k] + 0.03).map((k) => ({ key: k, cat: catOf(k), p: P[k], base: base[k], score: info(P[k], base[k]) + 0.12 * (P[k] - 0.6) })).sort((a, b) => b.score - a.score);
+  const c = KEYS.filter((k) => P[k] >= min && P[k] <= max && P[k] > base[k] + 0.03).map((k) => ({ key: k, cat: catOf(k), p: P[k], base: base[k], score: (info(P[k], base[k]) + 0.12 * (P[k] - 0.6)) * (WEIGHT[catOf(k)] ?? 1) })).sort((a, b) => b.score - a.score);
   const byCat = []; for (const x of c) if (!byCat.some((y) => y.cat === x.cat)) byCat.push(x); return { main: byCat[0] || null, byCat, all: c };
 }
 export function label(k, H, A) {

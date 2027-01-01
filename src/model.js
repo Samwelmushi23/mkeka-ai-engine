@@ -1,5 +1,5 @@
 // Time-weighted attack/defence ratings (Poisson, shrunk to a prior) for goals, shots on target, corners and cards.
-export const CFG = { halfLife: { g: 300, s: 300, c: 300, k: 300 }, prior: { g: 8, s: 20, c: 40, k: 25 }, sotBlend: 0.5, rho: -0.06 };
+export const CFG = { halfLife: { g: 300, s: 150, c: 300, k: 150 }, prior: { g: 4, s: 20, c: 80, k: 25 }, sotBlend: 0.3, rho: -0.06 }; // chosen by `npm run backtest -- --tune`
 const ok = (x) => !isNaN(x);
 const OBS = {
   s: (r) => [r.HST, r.AST], c: (r) => [r.HC, r.AC],

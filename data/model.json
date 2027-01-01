@@ -31,9 +31,9 @@
   "picks": {
    "best cards": {
     "n": 2279,
-    "hitRate": 0.769,
-    "predicted": 0.773,
-    "leagueAverage": 0.681
+    "hitRate": 0.767,
+    "predicted": 0.772,
+    "leagueAverage": 0.679
    },
    "best combo": {
     "n": 1393,
@@ -43,15 +43,15 @@
    },
    "best corners": {
     "n": 2452,
-    "hitRate": 0.796,
-    "predicted": 0.793,
-    "leagueAverage": 0.663
+    "hitRate": 0.792,
+    "predicted": 0.789,
+    "leagueAverage": 0.658
    },
    "best goals": {
     "n": 2428,
-    "hitRate": 0.784,
-    "predicted": 0.799,
-    "leagueAverage": 0.666
+    "hitRate": 0.78,
+    "predicted": 0.798,
+    "leagueAverage": 0.664
    },
    "best result": {
     "n": 2244,
@@ -61,89 +61,89 @@
    },
    "best shots": {
     "n": 2503,
-    "hitRate": 0.811,
-    "predicted": 0.829,
-    "leagueAverage": 0.664
+    "hitRate": 0.808,
+    "predicted": 0.828,
+    "leagueAverage": 0.663
    },
    "main": {
     "n": 2506,
-    "hitRate": 0.765,
-    "predicted": 0.797,
-    "leagueAverage": 0.608
+    "hitRate": 0.751,
+    "predicted": 0.785,
+    "leagueAverage": 0.591
    },
    "main:cards": {
-    "n": 299,
-    "hitRate": 0.729,
-    "predicted": 0.796,
-    "leagueAverage": 0.662
+    "n": 293,
+    "hitRate": 0.7,
+    "predicted": 0.773,
+    "leagueAverage": 0.633
    },
    "main:combo": {
-    "n": 176,
-    "hitRate": 0.716,
-    "predicted": 0.712,
-    "leagueAverage": 0.342
+    "n": 181,
+    "hitRate": 0.718,
+    "predicted": 0.71,
+    "leagueAverage": 0.347
    },
    "main:corners": {
-    "n": 683,
-    "hitRate": 0.751,
-    "predicted": 0.804,
-    "leagueAverage": 0.648
+    "n": 659,
+    "hitRate": 0.736,
+    "predicted": 0.784,
+    "leagueAverage": 0.621
    },
    "main:goals": {
-    "n": 399,
-    "hitRate": 0.787,
-    "predicted": 0.825,
-    "leagueAverage": 0.691
+    "n": 312,
+    "hitRate": 0.744,
+    "predicted": 0.802,
+    "leagueAverage": 0.649
    },
    "main:result": {
-    "n": 783,
-    "hitRate": 0.785,
-    "predicted": 0.793,
+    "n": 802,
+    "hitRate": 0.786,
+    "predicted": 0.79,
     "leagueAverage": 0.57
    },
    "main:shots": {
-    "n": 166,
-    "hitRate": 0.789,
-    "predicted": 0.815,
-    "leagueAverage": 0.609
+    "n": 259,
+    "hitRate": 0.772,
+    "predicted": 0.81,
+    "leagueAverage": 0.634
    }
   },
   "byConfidence": {
    "0.6": {
-    "n": 93,
-    "hitRate": 0.634,
-    "predicted": 0.629,
-    "leagueAverage": 0.34
+    "n": 109,
+    "hitRate": 0.624,
+    "predicted": 0.63,
+    "leagueAverage": 0.367
    },
    "0.65": {
-    "n": 167,
-    "hitRate": 0.623,
-    "predicted": 0.678,
-    "leagueAverage": 0.4
+    "n": 265,
+    "hitRate": 0.642,
+    "predicted": 0.677,
+    "leagueAverage": 0.459
    },
    "0.7": {
-    "n": 351,
-    "hitRate": 0.67,
+    "n": 404,
+    "hitRate": 0.676,
     "predicted": 0.726,
-    "leagueAverage": 0.508
+    "leagueAverage": 0.52
    },
    "0.75": {
-    "n": 490,
-    "hitRate": 0.716,
+    "n": 524,
+    "hitRate": 0.712,
     "predicted": 0.776,
-    "leagueAverage": 0.576
+    "leagueAverage": 0.58
    },
    "0.8": {
-    "n": 739,
-    "hitRate": 0.8,
-    "predicted": 0.826,
-    "leagueAverage": 0.658
+    "n": 665,
+    "hitRate": 0.789,
+    "predicted": 0.825,
+    "leagueAverage": 0.646
    },
    "0.85": {
-    "n": 666,
-    "hitRate": 0.866,
-    "predicted": 0.872,
-    "leagueAverage": 0.719
+    "n": 539,
+    "hitRate": 0.878,
+    "predicted": 0.871,
+    "leagueAverage": 0.696
    }
   }
  }

@@ -1,0 +1,11 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { nb, scoreGrid, fit, means, CFG } from '../src/model.js'; import { KEYS, probs, hit, label, calibrate, baseRates, pick } from '../src/markets.js'; import { TEAMS } from '../src/teams.js';
+const row = (i) => ({ t: i, season: 2026, HomeTeam: 'ABCD'[i % 4], AwayTeam: 'ABCD'[(i + 1 + (i >> 2) % 3) % 4], FTHG: i % 4, FTAG: i % 3, HTHG: i % 2, HTAG: 0, HST: 5, AST: 3 + (i % 3), HC: 6, AC: 4, HY: 2, AY: 2, HR: 0, AR: 0 });
+const R = [...Array(80)].map((_, i) => row(i)), M = fit(R, 81), { P, G } = probs(means(M, 'A', 'B'), M, CFG);
+test('distributions add to 1', () => { assert.ok(Math.abs(nb(5, 0.1, 80).reduce((a, b) => a + b) - 1) < 1e-6); assert.ok(Math.abs(scoreGrid(1.5, 1.1, -0.06).flat().reduce((a, b) => a + b) - 1) < 1e-9); });
+test('every option has a valid probability and a label', () => { for (const k of KEYS) { assert.ok(P[k] >= 0 && P[k] <= 1, k); assert.notEqual(label(k, 'X', 'Y'), k); } });
+test('over + under and home + draw + away are consistent after calibration', () => { const C = calibrate(P, baseRates(R), { result: 1.25, goals: 1.05, corners: 1.05 }); assert.ok(Math.abs(C['1X2:H'] + C['1X2:D'] + C['1X2:A'] - 1) < 1e-9); assert.ok(Math.abs(C['OU:2.5:O'] + C['OU:2.5:U'] - 1) < 1e-9); });
+test('settlement', () => { const r = { FTHG: 2, FTAG: 1, HTHG: 0, HTAG: 1, HST: 6, AST: 3, HC: 7, AC: 2, HY: 1, AY: 3, HR: 0, AR: 1 };
+  for (const [k, v] of Object.entries({ '1X2:H': true, 'DC:X2': false, 'OU:2.5:O': true, 'BTTS:N': false, 'TG:A:1.5:U': true, 'CB:H:O1.5': true, 'CB:1X:U3.5': true, 'C:8.5:O': true, 'CT:A:3.5:O': false, 'CM:H': true, 'K:4.5:O': true, 'KT:H:1.5:U': true, 'S:8.5:O': true, 'ST:H:5.5:O': true, 'FH:1.5:O': false })) assert.equal(hit(k, r), v, k); });
+test('main pick beats the league average', () => { const s = pick(P, baseRates(R)); if (s.main) assert.ok(s.main.p > s.main.base); });
+test('team codes are complete', () => { assert.equal(Object.keys(TEAMS).length, 96); });

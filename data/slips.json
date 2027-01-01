@@ -1,0 +1,188 @@
+[
+ {
+  "id": "2027-01-02-safe",
+  "date": "2027-01-02",
+  "type": "safe",
+  "title": "Safe",
+  "titleSw": "Salama",
+  "probability": 0.68,
+  "fairOdds": 1.47,
+  "firstKickoff": "2027-01-02T12:30:00.000Z",
+  "savedAt": "2027-01-01T20:06:00.781Z",
+  "status": "pending",
+  "legs": [
+   {
+    "matchId": "PL-2026-BHA-MUN",
+    "league": "Premier League",
+    "home": "Brighton",
+    "away": "Manchester United",
+    "kickoff": "2027-01-02T12:30:00.000Z",
+    "key": "TG:H:0.5:O",
+    "label": "Brighton to score",
+    "labelSw": "Brighton kufunga goli",
+    "probability": 0.819,
+    "won": null
+   },
+   {
+    "matchId": "PL-2026-ARS-IPS",
+    "league": "Premier League",
+    "home": "Arsenal",
+    "away": "Ipswich Town",
+    "kickoff": "2027-01-02T15:00:00.000Z",
+    "key": "1X2:H",
+    "label": "Arsenal to win",
+    "labelSw": "Arsenal kushinda",
+    "probability": 0.83,
+    "won": null
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-medium",
+  "date": "2027-01-02",
+  "type": "medium",
+  "title": "Medium",
+  "titleSw": "Wastani",
+  "probability": 0.358,
+  "fairOdds": 2.79,
+  "firstKickoff": "2027-01-02T12:30:00.000Z",
+  "savedAt": "2027-01-01T20:06:00.781Z",
+  "status": "pending",
+  "legs": [
+   {
+    "matchId": "PL-2026-BHA-MUN",
+    "league": "Premier League",
+    "home": "Brighton",
+    "away": "Manchester United",
+    "kickoff": "2027-01-02T12:30:00.000Z",
+    "key": "TG:H:0.5:O",
+    "label": "Brighton to score",
+    "labelSw": "Brighton kufunga goli",
+    "probability": 0.819,
+    "won": null
+   },
+   {
+    "matchId": "LL-2026-RAY-ATM",
+    "league": "La Liga",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "kickoff": "2027-01-02T13:00:00.000Z",
+    "key": "DC:X2",
+    "label": "Atlético Madrid win or draw",
+    "labelSw": "Atlético Madrid kushinda au sare",
+    "probability": 0.738,
+    "won": null
+   },
+   {
+    "matchId": "PL-2026-ARS-IPS",
+    "league": "Premier League",
+    "home": "Arsenal",
+    "away": "Ipswich Town",
+    "kickoff": "2027-01-02T15:00:00.000Z",
+    "key": "1X2:H",
+    "label": "Arsenal to win",
+    "labelSw": "Arsenal kushinda",
+    "probability": 0.83,
+    "won": null
+   },
+   {
+    "matchId": "PL-2026-LIV-COV",
+    "league": "Premier League",
+    "home": "Liverpool",
+    "away": "Coventry City",
+    "kickoff": "2027-01-02T15:00:00.000Z",
+    "key": "CB:H:O1.5",
+    "label": "Liverpool to win & over 1.5 goals",
+    "labelSw": "Liverpool kushinda na magoli zaidi ya 1.5",
+    "probability": 0.714,
+    "won": null
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-bold",
+  "date": "2027-01-02",
+  "type": "bold",
+  "title": "Bold",
+  "titleSw": "Jasiri",
+  "probability": 0.175,
+  "fairOdds": 5.72,
+  "firstKickoff": "2027-01-02T12:30:00.000Z",
+  "savedAt": "2027-01-01T20:06:00.781Z",
+  "status": "pending",
+  "legs": [
+   {
+    "matchId": "PL-2026-BHA-MUN",
+    "league": "Premier League",
+    "home": "Brighton",
+    "away": "Manchester United",
+    "kickoff": "2027-01-02T12:30:00.000Z",
+    "key": "TG:H:0.5:O",
+    "label": "Brighton to score",
+    "labelSw": "Brighton kufunga goli",
+    "probability": 0.819,
+    "won": null
+   },
+   {
+    "matchId": "LL-2026-RAY-ATM",
+    "league": "La Liga",
+    "home": "Rayo Vallecano",
+    "away": "Atlético Madrid",
+    "kickoff": "2027-01-02T13:00:00.000Z",
+    "key": "DC:X2",
+    "label": "Atlético Madrid win or draw",
+    "labelSw": "Atlético Madrid kushinda au sare",
+    "probability": 0.738,
+    "won": null
+   },
+   {
+    "matchId": "PL-2026-ARS-IPS",
+    "league": "Premier League",
+    "home": "Arsenal",
+    "away": "Ipswich Town",
+    "kickoff": "2027-01-02T15:00:00.000Z",
+    "key": "1X2:H",
+    "label": "Arsenal to win",
+    "labelSw": "Arsenal kushinda",
+    "probability": 0.83,
+    "won": null
+   },
+   {
+    "matchId": "PL-2026-LIV-COV",
+    "league": "Premier League",
+    "home": "Liverpool",
+    "away": "Coventry City",
+    "kickoff": "2027-01-02T15:00:00.000Z",
+    "key": "CB:H:O1.5",
+    "label": "Liverpool to win & over 1.5 goals",
+    "labelSw": "Liverpool kushinda na magoli zaidi ya 1.5",
+    "probability": 0.714,
+    "won": null
+   },
+   {
+    "matchId": "SA-2026-MON-MIL",
+    "league": "Serie A",
+    "home": "Monza",
+    "away": "AC Milan",
+    "kickoff": "2027-01-02T19:45:00.000Z",
+    "key": "DC:X2",
+    "label": "AC Milan win or draw",
+    "labelSw": "AC Milan kushinda au sare",
+    "probability": 0.779,
+    "won": null
+   },
+   {
+    "matchId": "LL-2026-ESP-BAR",
+    "league": "La Liga",
+    "home": "Espanyol",
+    "away": "Barcelona",
+    "kickoff": "2027-01-02T20:00:00.000Z",
+    "key": "CB:A:O1.5",
+    "label": "Barcelona to win & over 1.5 goals",
+    "labelSw": "Barcelona kushinda na magoli zaidi ya 1.5",
+    "probability": 0.626,
+    "won": null
+   }
+  ]
+ }
+]

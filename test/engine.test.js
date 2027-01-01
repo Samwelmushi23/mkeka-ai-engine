@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
-import { nb, scoreGrid, fit, means, CFG } from '../src/model.js'; import { KEYS, probs, hit, label, labelSw, calibrate, baseRates, pick } from '../src/markets.js'; import { update } from '../src/slips.js'; import { norm, toRow } from '../src/espn.js'; import { TEAMS } from '../src/teams.js';
+import { nb, scoreGrid, fit, means, CFG } from '../src/model.js'; import { KEYS, probs, hit, label, labelSw, calibrate, baseRates, pick } from '../src/markets.js'; import { LOGO } from '../src/logos.js'; import { update } from '../src/slips.js'; import { norm, toRow } from '../src/espn.js'; import { TEAMS } from '../src/teams.js';
 const row = (i) => ({ t: i, season: 2026, HomeTeam: 'ABCD'[i % 4], AwayTeam: 'ABCD'[(i + 1 + (i >> 2) % 3) % 4], FTHG: i % 4, FTAG: i % 3, HTHG: i % 2, HTAG: 0, HST: 5, AST: 3 + (i % 3), HC: 6, AC: 4, HY: 2, AY: 2, HR: 0, AR: 0 });
 const R = [...Array(80)].map((_, i) => row(i)), M = fit(R, 81), { P, G } = probs(means(M, 'A', 'B'), M, CFG);
 test('distributions add to 1', () => { assert.ok(Math.abs(nb(5, 0.1, 80).reduce((a, b) => a + b) - 1) < 1e-6); assert.ok(Math.abs(scoreGrid(1.5, 1.1, -0.06).flat().reduce((a, b) => a + b) - 1) < 1e-9); });
@@ -22,3 +22,5 @@ test('slips lock at first kick-off and settle', () => { const M = [...Array(7)].
   let s = update([], M, new Map(), new Date('2027-01-02T06:00:00Z')); assert.deepEqual(s.map((x) => x.legs.length), [2, 4, 6]); assert.ok(Math.abs(s[0].probability - 0.64) < 1e-9); assert.equal(new Set(s[2].legs.map((l) => l.matchId)).size, 6);
   const before = JSON.stringify(s.map((x) => x.legs)); M.forEach((m) => (m.mainPick = { ...m.mainPick, key: 'OU:3.5:O', probability: 0.9 })); s = update(s, M, new Map(), new Date('2027-01-02T10:30:00Z')); assert.equal(JSON.stringify(s.map((x) => x.legs)), before);
   const row = (h, a) => ({ FTHG: h, FTAG: a }); s = update(s, [], new Map([...Array(7)].map((_, i) => [`m${i}`, i === 5 ? row(0, 0) : row(2, 1)])), new Date('2027-01-02T22:00:00Z')); assert.deepEqual(s.map((x) => x.status), ['won', 'won', 'lost']); });
+
+test('every team has its own logo', () => { assert.equal(LOGO.size, 96); assert.equal(new Set(LOGO.values()).size, 96); assert.ok(![...LOGO.values()].includes(null)); assert.match(LOGO.get('Brighton'), /331\.png$/); });

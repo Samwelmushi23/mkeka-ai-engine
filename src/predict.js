@@ -5,6 +5,7 @@ import { fit, means } from './model.js';
 import { KEYS, probs, hit, baseRates, calibrate, pick, label, labelSw, catOf } from './markets.js';
 import { schedule, norm, freshResults } from './espn.js';
 import { TEAMS } from './teams.js';
+import { catalog, settleAll } from './options.js';
 import { LOGO } from './logos.js';
 import { update as updateSlips, record as slipRecord } from './slips.js';
 const DAYS = 8, now = new Date(process.env.NOW || Date.now()), today = now.toISOString().slice(0, 10), S = seasonStart(now);
@@ -30,7 +31,7 @@ function reasons(p, c) { const { H, A, mu, fh, fa, th, ta, h2h, base } = c, en =
   if (h2h.length >= 3 && /^(OU|BTTS|FH|C|K|S):/.test(p.key)) { const y = h2h.map((r) => hit(p.key, r)).filter((v) => v != null), k = y.filter(Boolean).length; if (y.length >= 3) add(`It came in for ${k} of their last ${y.length} league meetings.`, `Ilitokea mara ${k} katika mechi ${y.length} za mwisho walizokutana kwenye ligi.`); }
   return { reasons: en, reasonsSw: sw }; }
 const TITLES = { result: ['Match result', 'Matokeo'], goals: ['Goals', 'Magoli'], combo: ['Combined bets', 'Mchanganyiko'], corners: ['Corners', 'Kona'], cards: ['Cards', 'Kadi'], shots: ['Shots on target', 'Mashuti'] };
-const matches = [], fdName = new Map(Object.values(TEAMS).map(([fd, name]) => [norm(name), fd])), CODE = new Map(Object.values(TEAMS).map(([fd, , code]) => [fd, code])), rows = new Map(), NAME = new Map(Object.values(TEAMS).map(([fd, name]) => [fd, name])), tables = {}, recentResults = []; await mkdir(at('matchups/'), { recursive: true }); let dataTo = '', added = 0;
+const matches = [], fdName = new Map(Object.values(TEAMS).map(([fd, name]) => [norm(name), fd])), CODE = new Map(Object.values(TEAMS).map(([fd, , code]) => [fd, code])), rows = new Map(), NAME = new Map(Object.values(TEAMS).map(([fd, name]) => [fd, name])), tables = {}, recentResults = [], settled = []; await mkdir(at('matchups/'), { recursive: true }); let dataTo = '', added = 0;
 for (const L of LEAGUES) {
   let R, F; try { R = await results(L, S, 5); F = await fixtures(L, S); } catch (e) { console.warn('Skipped', L.name, e.message); continue; }
   if (!process.env.NO_ESPN) { const now_ = R.filter((r) => r.season === S), last = now_.at(-1)?.Date, have = new Set(now_.map((r) => `${r.HomeTeam}|${r.AwayTeam}`));
@@ -45,6 +46,7 @@ for (const L of LEAGUES) {
   const row = (t) => ({ name: NAME.get(t), code: CODE.get(t), logo: LOGO.get(NAME.get(t)) || null, ...T[t], form: form(cur, t, 5).map((x) => x.res).join('') }), squad = Object.keys(T).filter((t) => CODE.has(t));
   tables[L.id] = squad.map(row);
   for (const r of cur) if (r.t >= Date.parse(today) / 864e5 - 10 && CODE.has(r.HomeTeam) && CODE.has(r.AwayTeam)) recentResults.push({ id: `${L.id}-${S}-${CODE.get(r.HomeTeam)}-${CODE.get(r.AwayTeam)}`, date: r.Date, leagueId: L.id, home: NAME.get(r.HomeTeam), away: NAME.get(r.AwayTeam), homeLogo: LOGO.get(NAME.get(r.HomeTeam)), awayLogo: LOGO.get(NAME.get(r.AwayTeam)), score: `${r.FTHG}-${r.FTAG}`, hits: KEYS.filter((k) => hit(k, r)), unknown: KEYS.filter((k) => hit(k, r) == null) });
+  for (const r of cur) if (r.t >= Date.parse(today) / 864e5 - 14 && CODE.has(r.HomeTeam) && CODE.has(r.AwayTeam)) settled.push({ id: `${L.id}-${S}-${CODE.get(r.HomeTeam)}-${CODE.get(r.AwayTeam)}`, date: r.Date, home: r.FTHG, away: r.FTAG, halfTime: Number.isNaN(r.HTHG + r.HTAG) ? null : `${r.HTHG}-${r.HTAG}`, ...settleAll(r) });
   // Team v Team: every possible pairing inside the league, home and away.
   const pairs = {}; for (const h of squad) for (const a of squad) if (h !== a) { const H = NAME.get(h), A = NAME.get(a), mu = means(M, h, a), { P: raw, G } = probs(mu, M, cfg, fhShare), P = calibrate(raw, base, slopes), pk = pick(P, base), s = (p, k) => ({ key: p.key, category: p.cat, label: label(p.key, H, A), labelSw: labelSw(p.key, H, A), probability: r3(p.p * k), leagueAverage: r3(p.base) });
     pairs[`${CODE.get(h)}-${CODE.get(a)}`] = { outcome: { home: r3(P['1X2:H']), draw: r3(P['1X2:D']), away: r3(P['1X2:A']) }, expected: { goals: mu.g.map(r1), shotsOnTarget: mu.s.map(r1), corners: mu.c.map(r1), cards: mu.k.map(r1) },
@@ -76,6 +78,7 @@ for (const m of matches) { if (!m.mainPick || !(m.featured || hist.some((h) => h
 const doneH = hist.filter((h) => h.won != null); const record = { settled: doneH.length, won: doneH.filter((h) => h.won).length, pending: hist.length - doneH.length };
 slips = updateSlips(slips, matches, rows, now);
 for (const m of matches) delete m.fd;
+await writeFile(at('options.json'), JSON.stringify(catalog())); await writeFile(at('settle.json'), JSON.stringify({ generatedAt: now.toISOString(), results: settled }));
 await writeFile(at('history.json'), JSON.stringify(hist, null, 1)); await writeFile(at('slips.json'), JSON.stringify(slips, null, 1));
 await writeFile(at('predictions.json'), JSON.stringify({ version: 1, generatedAt: now.toISOString(), resultsUpTo: dataTo, notice: 'Statistical estimates, not guarantees. 18+. Bet responsibly.', noticeSw: 'Haya ni makadirio ya takwimu, si uhakika. Miaka 18+. Cheza kwa kiasi.', leagues: LEAGUES.map(({ id, name, country }) => ({ id, name, country })), sources: [
   { name: 'football-data.co.uk', url: 'https://www.football-data.co.uk', what: 'Results, shots, corners and cards since 1993 (via the public datasets/football-datasets collection)', whatSw: 'Matokeo, mashuti, kona na kadi tangu 1993' },

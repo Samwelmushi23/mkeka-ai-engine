@@ -12,7 +12,7 @@
   "label": "Under 3.5 goals",
   "category": "goals",
   "probability": 0.768,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-BHA-MUN",
@@ -27,7 +27,7 @@
   "label": "Brighton over 3.5 shots on target",
   "category": "shots",
   "probability": 0.808,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-ARS-IPS",
@@ -42,7 +42,7 @@
   "label": "Arsenal to win",
   "category": "result",
   "probability": 0.817,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-LIV-COV",
@@ -57,7 +57,7 @@
   "label": "Liverpool to win & over 1.5 goals",
   "category": "combo",
   "probability": 0.689,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-BOU-AVL",
@@ -117,7 +117,7 @@
   "label": "Manchester City win or draw",
   "category": "result",
   "probability": 0.83,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-CHE-NEW",
@@ -132,7 +132,7 @@
   "label": "Over 4.5 cards",
   "category": "cards",
   "probability": 0.652,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "L1-2026-RCL-PSG",
@@ -147,7 +147,7 @@
   "label": "Paris Saint-Germain over 3.5 shots on target",
   "category": "shots",
   "probability": 0.759,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "LL-2026-RMA-GET",
@@ -162,7 +162,7 @@
   "label": "Real Madrid over 5.5 shots on target",
   "category": "shots",
   "probability": 0.676,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "LL-2026-ESP-BAR",
@@ -170,14 +170,14 @@
   "season": 2026,
   "leagueId": "LL",
   "league": "La Liga",
-  "date": "2027-01-03",
+  "date": "2027-01-02",
   "home": "Espanyol",
   "away": "Barcelona",
   "key": "ST:A:5.5:O",
   "label": "Barcelona over 5.5 shots on target",
   "category": "shots",
   "probability": 0.599,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "SA-2026-BOL-JUV",
@@ -192,7 +192,7 @@
   "label": "Bologna under 5.5 shots on target",
   "category": "shots",
   "probability": 0.82,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-SUN-LIV",
@@ -207,7 +207,7 @@
   "label": "Liverpool to win most corners",
   "category": "corners",
   "probability": 0.641,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-ARS-BRE",
@@ -222,7 +222,7 @@
   "label": "Brentford under 4.5 shots on target",
   "category": "shots",
   "probability": 0.846,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-EVE-AVL",
@@ -237,7 +237,7 @@
   "label": "Everton under 2.5 goals",
   "category": "goals",
   "probability": 0.833,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-BHA-BOU",
@@ -252,7 +252,7 @@
   "label": "Brighton win or draw",
   "category": "result",
   "probability": 0.758,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-NFO-HUL",
@@ -282,7 +282,7 @@
   "label": "Leeds United under 6.5 corners",
   "category": "corners",
   "probability": 0.804,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "SA-2026-LAZ-INT",
@@ -297,7 +297,7 @@
   "label": "Inter Milan over 3.5 shots on target",
   "category": "shots",
   "probability": 0.75,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-CRY-CHE",
@@ -312,7 +312,7 @@
   "label": "Chelsea to win most corners",
   "category": "corners",
   "probability": 0.614,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "SA-2026-MIL-FIO",
@@ -320,14 +320,14 @@
   "season": 2026,
   "leagueId": "SA",
   "league": "Serie A",
-  "date": "2027-01-06",
+  "date": "2027-01-05",
   "home": "AC Milan",
   "away": "Fiorentina",
   "key": "DC:1X",
   "label": "AC Milan win or draw",
   "category": "result",
   "probability": 0.79,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "SA-2026-JUV-TOR",
@@ -342,7 +342,7 @@
   "label": "Torino under 4.5 shots on target",
   "category": "shots",
   "probability": 0.829,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-FUL-TOT",
@@ -357,7 +357,7 @@
   "label": "Fulham under 6.5 shots on target",
   "category": "shots",
   "probability": 0.851,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
  },
  {
   "id": "PL-2026-MUN-NEW",
@@ -372,6 +372,156 @@
   "label": "Manchester United over 3.5 shots on target",
   "category": "shots",
   "probability": 0.825,
-  "savedAt": "2027-01-01T19:06:43.299Z"
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "LL-2026-RAY-ATM",
+  "fd": "Vallecano|Ath Madrid",
+  "season": 2026,
+  "leagueId": "LL",
+  "league": "La Liga",
+  "date": "2027-01-02",
+  "home": "Rayo Vallecano",
+  "away": "Atlético Madrid",
+  "key": "DC:X2",
+  "label": "Atlético Madrid win or draw",
+  "category": "result",
+  "probability": 0.741,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "SA-2026-MON-MIL",
+  "fd": "Monza|Milan",
+  "season": 2026,
+  "leagueId": "SA",
+  "league": "Serie A",
+  "date": "2027-01-02",
+  "home": "Monza",
+  "away": "AC Milan",
+  "key": "DC:X2",
+  "label": "AC Milan win or draw",
+  "category": "result",
+  "probability": 0.782,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "SA-2026-INT-SAS",
+  "fd": "Inter|Sassuolo",
+  "season": 2026,
+  "leagueId": "SA",
+  "league": "Serie A",
+  "date": "2027-01-03",
+  "home": "Inter Milan",
+  "away": "Sassuolo",
+  "key": "ST:H:5.5:O",
+  "label": "Inter Milan over 5.5 shots on target",
+  "category": "shots",
+  "probability": 0.749,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "LL-2026-BET-ALA",
+  "fd": "Betis|Alaves",
+  "season": 2026,
+  "leagueId": "LL",
+  "league": "La Liga",
+  "date": "2027-01-04",
+  "home": "Real Betis",
+  "away": "Alavés",
+  "key": "S:6.5:O",
+  "label": "Over 6.5 shots on target",
+  "category": "shots",
+  "probability": 0.813,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "SA-2026-VEN-ROM",
+  "fd": "Venezia|Roma",
+  "season": 2026,
+  "leagueId": "SA",
+  "league": "Serie A",
+  "date": "2027-01-05",
+  "home": "Venezia",
+  "away": "Roma",
+  "key": "1X2:A",
+  "label": "Roma to win",
+  "category": "result",
+  "probability": 0.668,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "SA-2026-ATA-COM",
+  "fd": "Atalanta|Como",
+  "season": 2026,
+  "leagueId": "SA",
+  "league": "Serie A",
+  "date": "2027-01-06",
+  "home": "Atalanta",
+  "away": "Como",
+  "key": "ST:A:3.5:O",
+  "label": "Como over 3.5 shots on target",
+  "category": "shots",
+  "probability": 0.707,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "SA-2026-NAP-CAG",
+  "fd": "Napoli|Cagliari",
+  "season": 2026,
+  "leagueId": "SA",
+  "league": "Serie A",
+  "date": "2027-01-07",
+  "home": "Napoli",
+  "away": "Cagliari",
+  "key": "ST:H:4.5:O",
+  "label": "Napoli over 4.5 shots on target",
+  "category": "shots",
+  "probability": 0.7,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "SA-2026-SAS-UDI",
+  "fd": "Sassuolo|Udinese",
+  "season": 2026,
+  "leagueId": "SA",
+  "league": "Serie A",
+  "date": "2027-01-07",
+  "home": "Sassuolo",
+  "away": "Udinese",
+  "key": "ST:A:2.5:O",
+  "label": "Udinese over 2.5 shots on target",
+  "category": "shots",
+  "probability": 0.811,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "BL-2026-BVB-M05",
+  "fd": "Dortmund|Mainz",
+  "season": 2026,
+  "leagueId": "BL",
+  "league": "Bundesliga",
+  "date": "2027-01-08",
+  "home": "Borussia Dortmund",
+  "away": "Mainz 05",
+  "key": "DC:1X",
+  "label": "Borussia Dortmund win or draw",
+  "category": "result",
+  "probability": 0.831,
+  "savedAt": "2027-01-01T19:17:42.831Z"
+ },
+ {
+  "id": "LL-2026-ELC-GET",
+  "fd": "Elche|Getafe",
+  "season": 2026,
+  "leagueId": "LL",
+  "league": "La Liga",
+  "date": "2027-01-08",
+  "home": "Elche",
+  "away": "Getafe",
+  "key": "ST:A:4.5:U",
+  "label": "Getafe under 4.5 shots on target",
+  "category": "shots",
+  "probability": 0.832,
+  "savedAt": "2027-01-01T19:17:42.831Z"
  }
 ]

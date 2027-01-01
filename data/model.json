@@ -1,0 +1,150 @@
+{
+ "cfg": {
+  "halfLife": {
+   "g": 300,
+   "s": 150,
+   "c": 300,
+   "k": 150
+  },
+  "prior": {
+   "g": 4,
+   "s": 20,
+   "c": 80,
+   "k": 25
+  },
+  "sotBlend": 0.3,
+  "rho": -0.06
+ },
+ "slopes": {
+  "result": 1.25,
+  "goals": 1.05,
+  "combo": 1.2,
+  "shots": 0.95,
+  "corners": 1.05,
+  "cards": 1
+ },
+ "backtest": {
+  "trainedOn": "2023/24-2024/25",
+  "testedOn": "2025/26 onwards",
+  "matches": 2506,
+  "winnerAccuracy": 0.526,
+  "picks": {
+   "best cards": {
+    "n": 2279,
+    "hitRate": 0.769,
+    "predicted": 0.773,
+    "leagueAverage": 0.681
+   },
+   "best combo": {
+    "n": 1393,
+    "hitRate": 0.648,
+    "predicted": 0.664,
+    "leagueAverage": 0.459
+   },
+   "best corners": {
+    "n": 2452,
+    "hitRate": 0.796,
+    "predicted": 0.793,
+    "leagueAverage": 0.663
+   },
+   "best goals": {
+    "n": 2428,
+    "hitRate": 0.784,
+    "predicted": 0.799,
+    "leagueAverage": 0.666
+   },
+   "best result": {
+    "n": 2244,
+    "hitRate": 0.742,
+    "predicted": 0.752,
+    "leagueAverage": 0.588
+   },
+   "best shots": {
+    "n": 2503,
+    "hitRate": 0.811,
+    "predicted": 0.829,
+    "leagueAverage": 0.664
+   },
+   "main": {
+    "n": 2506,
+    "hitRate": 0.778,
+    "predicted": 0.808,
+    "leagueAverage": 0.609
+   },
+   "main:cards": {
+    "n": 175,
+    "hitRate": 0.714,
+    "predicted": 0.792,
+    "leagueAverage": 0.639
+   },
+   "main:combo": {
+    "n": 111,
+    "hitRate": 0.658,
+    "predicted": 0.711,
+    "leagueAverage": 0.331
+   },
+   "main:corners": {
+    "n": 437,
+    "hitRate": 0.741,
+    "predicted": 0.801,
+    "leagueAverage": 0.632
+   },
+   "main:goals": {
+    "n": 151,
+    "hitRate": 0.748,
+    "predicted": 0.818,
+    "leagueAverage": 0.664
+   },
+   "main:result": {
+    "n": 502,
+    "hitRate": 0.797,
+    "predicted": 0.796,
+    "leagueAverage": 0.562
+   },
+   "main:shots": {
+    "n": 1130,
+    "hitRate": 0.81,
+    "predicted": 0.826,
+    "leagueAverage": 0.637
+   }
+  },
+  "byConfidence": {
+   "0.6": {
+    "n": 70,
+    "hitRate": 0.6,
+    "predicted": 0.628,
+    "leagueAverage": 0.327
+   },
+   "0.65": {
+    "n": 136,
+    "hitRate": 0.64,
+    "predicted": 0.678,
+    "leagueAverage": 0.366
+   },
+   "0.7": {
+    "n": 275,
+    "hitRate": 0.687,
+    "predicted": 0.725,
+    "leagueAverage": 0.473
+   },
+   "0.75": {
+    "n": 440,
+    "hitRate": 0.718,
+    "predicted": 0.777,
+    "leagueAverage": 0.552
+   },
+   "0.8": {
+    "n": 787,
+    "hitRate": 0.808,
+    "predicted": 0.826,
+    "leagueAverage": 0.647
+   },
+   "0.85": {
+    "n": 798,
+    "hitRate": 0.852,
+    "predicted": 0.873,
+    "leagueAverage": 0.716
+   }
+  }
+ }
+}

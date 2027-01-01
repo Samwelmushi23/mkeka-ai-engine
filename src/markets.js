@@ -53,10 +53,13 @@ export function baseRates(rows) { const o = {}; for (const k of KEYS) { let n = 
 // so "Over 0.5 goals"-style filler never wins.
 export const info = (p, b) => p * Math.log(p / b) + (1 - p) * Math.log((1 - p) / (1 - b));
 // Shots on target are the most predictable option but fewer bookmakers offer them, so they need a bigger lead to be the main pick.
+export const LEAD = 0.1;
 export const WEIGHT = { shots: 0.55 };
 export function pick(P, base, { min = 0.6, max = 0.9 } = {}) {
   const c = KEYS.filter((k) => P[k] >= min && P[k] <= max && P[k] > base[k] + 0.03).map((k) => ({ key: k, cat: catOf(k), p: P[k], base: base[k], score: (info(P[k], base[k]) + 0.12 * (P[k] - 0.6)) * (WEIGHT[catOf(k)] ?? 1) })).sort((a, b) => b.score - a.score);
-  const byCat = []; for (const x of c) if (!byCat.some((y) => y.cat === x.cat)) byCat.push(x); return { main: byCat[0] || null, byCat, all: c };
+  const byCat = []; for (const x of c) if (!byCat.some((y) => y.cat === x.cat)) byCat.push(x); // The main pick must be clearly better than the league average, not just a safe-looking bet that usually comes in anyway.
+  const main = c.find((x) => x.p - x.base >= LEAD) || c[0] || null; if (main) { const rest = byCat.filter((x) => x.cat !== main.cat); return { main, byCat: [main, ...rest], all: c }; }
+  return { main, byCat, all: c };
 }
 export function label(k, H, A) {
   const [m, x, y, z] = k.split(':'), T = x === 'H' ? H : A, w = (s) => (s === 'O' ? 'Over' : 'Under');

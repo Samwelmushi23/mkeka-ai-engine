@@ -8,7 +8,7 @@
   "probability": 0.677,
   "fairOdds": 1.48,
   "firstKickoff": "2027-01-02T15:00:00.000Z",
-  "savedAt": "2027-01-01T21:46:04.006Z",
+  "savedAt": "2027-01-01T23:05:42.633Z",
   "status": "pending",
   "legs": [
    {
@@ -50,7 +50,7 @@
   "probability": 0.326,
   "fairOdds": 3.06,
   "firstKickoff": "2027-01-02T12:30:00.000Z",
-  "savedAt": "2027-01-01T21:46:04.006Z",
+  "savedAt": "2027-01-01T23:05:42.633Z",
   "status": "pending",
   "legs": [
    {
@@ -120,7 +120,7 @@
   "probability": 0.158,
   "fairOdds": 6.32,
   "firstKickoff": "2027-01-02T12:30:00.000Z",
-  "savedAt": "2027-01-01T21:46:04.006Z",
+  "savedAt": "2027-01-01T23:05:42.633Z",
   "status": "pending",
   "legs": [
    {

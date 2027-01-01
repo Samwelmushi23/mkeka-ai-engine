@@ -1,0 +1,23 @@
+name: Update predictions
+on:
+  schedule: [{ cron: '17 */4 * * *' }]
+  workflow_dispatch:
+  push: { branches: [main], paths: ['src/**', '.github/workflows/predict.yml'] }
+permissions: { contents: write }
+concurrency: { group: predict, cancel-in-progress: false }
+jobs:
+  predict:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node --test
+      - run: node src/predict.js
+      - name: Save the new predictions
+        run: |
+          git config user.name "predictions-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Update predictions" && git pull --rebase && git push)

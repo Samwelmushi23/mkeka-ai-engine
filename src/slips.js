@@ -14,7 +14,7 @@ export function build(date, matches, now) {
     const legs = c.sort((a, b) => rank(b) - rank(a)).slice(0, T.legs); if (legs.length < T.legs) return null;
     legs.sort((a, b) => a.kickoff.localeCompare(b.kickoff)); const p = legs.reduce((x, m) => x * m.mainPick.probability, 1);
     return { id: `${date}-${T.type}`, date, type: T.type, title: T.title, titleSw: T.titleSw, probability: r3(p), fairOdds: +(1 / p).toFixed(2), firstKickoff: legs[0].kickoff, savedAt: now.toISOString(), status: 'pending',
-      legs: legs.map((m) => ({ matchId: m.id, league: m.league, home: m.home.name, away: m.away.name, kickoff: m.kickoff, key: m.mainPick.key, label: m.mainPick.label, labelSw: m.mainPick.labelSw, probability: m.mainPick.probability, won: null })) };
+      legs: legs.map((m) => ({ matchId: m.id, league: m.league, home: m.home.name, away: m.away.name, homeLogo: m.home.logo || null, awayLogo: m.away.logo || null, kickoff: m.kickoff, key: m.mainPick.key, label: m.mainPick.label, labelSw: m.mainPick.labelSw, probability: m.mainPick.probability, won: null })) };
   }).filter(Boolean);
 }
 export function update(slips, matches, rows, now) {

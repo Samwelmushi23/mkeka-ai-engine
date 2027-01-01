@@ -31,7 +31,7 @@ export async function schedule(lgId, days) {
     const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${SLUG[lgId]}/scoreboard?dates=${d.replaceAll('-', '')}`, { signal: AbortSignal.timeout(8000) });
     if (!r.ok) continue;
     for (const e of (await r.json()).events || []) { const c = e.competitions[0].competitors, n = (s) => norm(c.find((x) => x.homeAway === s).team.displayName);
-      out.set(`${n('home')}|${n('away')}`, { kickoff: new Date(e.date).toISOString(), espnId: e.id, state: e.status?.type?.state, venue: e.competitions[0].venue?.fullName || null }); }
+      out.set(`${n('home')}|${n('away')}`, { kickoff: new Date(e.date).toISOString(), espnId: e.id, state: e.status?.type?.state, venue: e.competitions[0].venue?.fullName || null, scorers: ['home', 'away'].map((s) => { const l = c.find((x) => x.homeAway === s)?.leaders?.find((x) => x.name === 'goals')?.leaders?.[0]; return l?.athlete?.displayName && l.value > 0 ? { name: l.athlete.displayName, goals: l.value } : null; }) }); }
   } catch { if (!out.size) return out; } }
   return out;
 }

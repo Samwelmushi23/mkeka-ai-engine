@@ -66,3 +66,12 @@ export function label(k, H, A) {
     case 'CB': return `${R[x]} & ${y[0] === 'O' ? 'over' : 'under'} ${y.slice(1)} goals`; case 'C': return `${w(y)} ${x} corners`; case 'CT': return `${T} ${w(z).toLowerCase()} ${y} corners`;
     case 'CM': return `${T} to win most corners`; case 'K': return `${w(y)} ${x} cards`; case 'KT': return `${T} ${w(z).toLowerCase()} ${y} cards`; case 'S': return `${w(y)} ${x} shots on target`; case 'ST': return `${T} ${w(z).toLowerCase()} ${y} shots on target`; } return k;
 }
+
+export function labelSw(k, H, A) {
+  const [m, x, y, z] = k.split(':'), T = x === 'H' ? H : A, w = (s) => (s === 'O' ? 'zaidi ya' : 'chini ya');
+  const R = { H: `${H} kushinda`, D: 'Sare', A: `${A} kushinda`, '1X': `${H} kushinda au sare`, X2: `${A} kushinda au sare`, 12: `${H} au ${A} kushinda (hakuna sare)` };
+  switch (m) { case '1X2': case 'DC': return R[x]; case 'OU': return `Magoli ${w(y)} ${x}`; case 'BTTS': return x === 'Y' ? 'Timu zote kufunga' : 'Angalau timu moja kutofunga';
+    case 'TG': return y === '0.5' ? (z === 'O' ? `${T} kufunga goli` : `${T} kutofunga`) : `${T} magoli ${w(z)} ${y}`; case 'FH': return `Kipindi cha kwanza: magoli ${w(y)} ${x}`;
+    case 'CB': return `${R[x]} na magoli ${w(y[0])} ${y.slice(1)}`; case 'C': return `Kona ${w(y)} ${x}`; case 'CT': return `${T} kona ${w(z)} ${y}`; case 'CM': return `${T} kupata kona nyingi zaidi`;
+    case 'K': return `Kadi ${w(y)} ${x}`; case 'KT': return `${T} kadi ${w(z)} ${y}`; case 'S': return `Mashuti yaliyolenga goli ${w(y)} ${x}`; case 'ST': return `${T} mashuti yaliyolenga goli ${w(z)} ${y}`; } return k;
+}

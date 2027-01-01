@@ -1,0 +1,3 @@
+{ "name": "football-predictions-engine", "version": "1.0.0", "type": "module", "private": true,
+  "scripts": { "predict": "node src/predict.js", "backtest": "node src/backtest.js", "test": "node --test" },
+  "engines": { "node": ">=20" } }

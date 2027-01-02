@@ -8,7 +8,7 @@
   "probability": 0.681,
   "fairOdds": 1.47,
   "firstKickoff": "2027-01-03T16:30:00.000Z",
-  "savedAt": "2027-01-02T06:51:44.495Z",
+  "savedAt": "2027-01-02T14:24:59.624Z",
   "status": "pending",
   "legs": [
    {
@@ -50,7 +50,7 @@
   "probability": 0.362,
   "fairOdds": 2.76,
   "firstKickoff": "2027-01-03T15:15:00.000Z",
-  "savedAt": "2027-01-02T06:51:44.495Z",
+  "savedAt": "2027-01-02T14:24:59.624Z",
   "status": "pending",
   "legs": [
    {
@@ -118,9 +118,9 @@
   "title": "Bold",
   "titleSw": "Jasiri",
   "probability": 0.172,
-  "fairOdds": 5.8,
+  "fairOdds": 5.81,
   "firstKickoff": "2027-01-03T11:30:00.000Z",
-  "savedAt": "2027-01-02T06:51:44.495Z",
+  "savedAt": "2027-01-02T14:24:59.624Z",
   "status": "pending",
   "legs": [
    {
@@ -148,7 +148,7 @@
     "key": "K:4.5:O",
     "label": "Over 4.5 cards",
     "labelSw": "Kadi zaidi ya 4.5",
-    "probability": 0.645,
+    "probability": 0.644,
     "won": null
    },
    {
@@ -218,7 +218,7 @@
   "probability": 0.677,
   "fairOdds": 1.48,
   "firstKickoff": "2027-01-02T15:00:00.000Z",
-  "savedAt": "2027-01-02T06:51:44.495Z",
+  "savedAt": "2027-01-02T14:24:59.624Z",
   "status": "pending",
   "legs": [
    {
@@ -275,7 +275,11 @@
     "label": "Brighton win or draw",
     "labelSw": "Brighton kushinda au sare",
     "probability": 0.753,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 4,
+     "away": 2
+    }
    },
    {
     "matchId": "LL-2026-RAY-ATM",
@@ -345,7 +349,11 @@
     "label": "Brighton win or draw",
     "labelSw": "Brighton kushinda au sare",
     "probability": 0.753,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 4,
+     "away": 2
+    }
    },
    {
     "matchId": "LL-2026-RAY-ATM",

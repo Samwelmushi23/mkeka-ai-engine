@@ -1,6 +1,6 @@
 name: Update predictions
 on:
-  schedule: [{ cron: '23 * * * *' }]
+  schedule: [{ cron: '13,43 * * * *' }]
   workflow_dispatch:
   push: { branches: [main], paths: ['src/**', '.github/workflows/predict.yml'] }
 permissions: { contents: write }

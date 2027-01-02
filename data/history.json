@@ -52,7 +52,12 @@
   "label": "Arsenal to win",
   "category": "result",
   "probability": 0.827,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T14:24:59.624Z",
+  "result": {
+   "home": 2,
+   "away": 0
+  },
+  "won": true
  },
  {
   "id": "PL-2026-LIV-COV",
@@ -67,7 +72,12 @@
   "label": "Liverpool to win & over 1.5 goals",
   "category": "combo",
   "probability": 0.712,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T14:24:59.624Z",
+  "result": {
+   "home": 2,
+   "away": 1
+  },
+  "won": true
  },
  {
   "id": "PL-2026-BOU-AVL",
@@ -82,7 +92,12 @@
   "label": "Bournemouth over 1.5 cards",
   "category": "cards",
   "probability": 0.652,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T14:24:59.624Z",
+  "result": {
+   "home": 1,
+   "away": 1
+  },
+  "won": false
  },
  {
   "id": "L1-2026-ASM-NIC",
@@ -97,7 +112,7 @@
   "label": "Monaco win or draw & over 1.5 goals",
   "category": "combo",
   "probability": 0.612,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "L1-2026-B29-MAR",
@@ -112,7 +127,12 @@
   "label": "Brest under 6.5 corners",
   "category": "corners",
   "probability": 0.819,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T14:24:59.624Z",
+  "result": {
+   "home": 2,
+   "away": 1
+  },
+  "won": true
  },
  {
   "id": "PL-2026-MCI-TOT",
@@ -127,7 +147,7 @@
   "label": "Manchester City win or draw",
   "category": "result",
   "probability": 0.819,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-CHE-NEW",
@@ -142,7 +162,7 @@
   "label": "Over 4.5 cards",
   "category": "cards",
   "probability": 0.644,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "L1-2026-RCL-PSG",
@@ -157,7 +177,7 @@
   "label": "Paris Saint-Germain win or draw",
   "category": "result",
   "probability": 0.72,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "LL-2026-RMA-GET",
@@ -172,7 +192,7 @@
   "label": "Real Madrid to win",
   "category": "result",
   "probability": 0.754,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "LL-2026-ESP-BAR",
@@ -187,7 +207,7 @@
   "label": "Barcelona to win & over 1.5 goals",
   "category": "combo",
   "probability": 0.624,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-BOL-JUV",
@@ -202,7 +222,7 @@
   "label": "Bologna under 5.5 shots on target",
   "category": "shots",
   "probability": 0.814,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-SUN-LIV",
@@ -217,7 +237,7 @@
   "label": "Liverpool to win most corners",
   "category": "corners",
   "probability": 0.621,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-ARS-BRE",
@@ -232,7 +252,7 @@
   "label": "Brentford under 5.5 corners",
   "category": "corners",
   "probability": 0.823,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-EVE-AVL",
@@ -247,7 +267,7 @@
   "label": "Aston Villa win or draw",
   "category": "result",
   "probability": 0.661,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-BHA-BOU",
@@ -262,7 +282,7 @@
   "label": "Brighton win or draw",
   "category": "result",
   "probability": 0.741,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-NFO-HUL",
@@ -277,7 +297,7 @@
   "label": "Nottingham Forest under 2.5 cards",
   "category": "cards",
   "probability": 0.786,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-LEE-MCI",
@@ -292,7 +312,7 @@
   "label": "Leeds United under 6.5 corners",
   "category": "corners",
   "probability": 0.79,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-LAZ-INT",
@@ -307,7 +327,7 @@
   "label": "Inter Milan over 3.5 shots on target",
   "category": "shots",
   "probability": 0.745,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-CRY-CHE",
@@ -322,7 +342,7 @@
   "label": "Chelsea to win most corners",
   "category": "corners",
   "probability": 0.625,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-MIL-FIO",
@@ -337,7 +357,7 @@
   "label": "AC Milan win or draw",
   "category": "result",
   "probability": 0.785,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-JUV-TOR",
@@ -352,7 +372,7 @@
   "label": "Juventus under 1.5 cards",
   "category": "cards",
   "probability": 0.64,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-FUL-TOT",
@@ -367,7 +387,7 @@
   "label": "Tottenham over 3.5 corners",
   "category": "corners",
   "probability": 0.707,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "PL-2026-MUN-NEW",
@@ -382,7 +402,7 @@
   "label": "Manchester United over 3.5 shots on target",
   "category": "shots",
   "probability": 0.828,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "LL-2026-RAY-ATM",
@@ -397,7 +417,12 @@
   "label": "Atlético Madrid win or draw",
   "category": "result",
   "probability": 0.736,
-  "savedAt": "2027-01-02T06:51:44.495Z"
+  "savedAt": "2027-01-02T06:51:44.495Z",
+  "result": {
+   "home": 1,
+   "away": 2
+  },
+  "won": true
  },
  {
   "id": "SA-2026-MON-MIL",
@@ -412,7 +437,7 @@
   "label": "AC Milan win or draw",
   "category": "result",
   "probability": 0.777,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-INT-SAS",
@@ -427,7 +452,7 @@
   "label": "Inter Milan to win & over 1.5 goals",
   "category": "combo",
   "probability": 0.738,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "LL-2026-BET-ALA",
@@ -442,7 +467,7 @@
   "label": "Over 6.5 shots on target",
   "category": "shots",
   "probability": 0.808,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-VEN-ROM",
@@ -457,7 +482,7 @@
   "label": "Roma to win",
   "category": "result",
   "probability": 0.664,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-ATA-COM",
@@ -472,7 +497,7 @@
   "label": "Under 4.5 cards",
   "category": "cards",
   "probability": 0.761,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-NAP-CAG",
@@ -487,7 +512,7 @@
   "label": "Napoli to win most corners",
   "category": "corners",
   "probability": 0.75,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-SAS-UDI",
@@ -502,7 +527,7 @@
   "label": "Udinese over 2.5 shots on target",
   "category": "shots",
   "probability": 0.805,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "BL-2026-BVB-M05",
@@ -517,7 +542,7 @@
   "label": "Borussia Dortmund win or draw",
   "category": "result",
   "probability": 0.826,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "LL-2026-ELC-GET",
@@ -532,7 +557,7 @@
   "label": "Under 2.5 goals",
   "category": "goals",
   "probability": 0.66,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "SA-2026-ROM-MIL",
@@ -547,7 +572,7 @@
   "label": "AC Milan under 5.5 corners",
   "category": "corners",
   "probability": 0.807,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "BL-2026-BMG-FCB",
@@ -562,7 +587,7 @@
   "label": "Bayern Munich to win & over 1.5 goals",
   "category": "combo",
   "probability": 0.708,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "LL-2026-RMA-LEV",
@@ -577,7 +602,7 @@
   "label": "Real Madrid to win & over 1.5 goals",
   "category": "combo",
   "probability": 0.747,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "LL-2026-ATM-RAC",
@@ -592,7 +617,7 @@
   "label": "Atlético Madrid to win & over 1.5 goals",
   "category": "combo",
   "probability": 0.751,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "BL-2026-HSV-B04",
@@ -607,7 +632,7 @@
   "label": "Bayer Leverkusen win or draw",
   "category": "result",
   "probability": 0.778,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  },
  {
   "id": "BL-2026-SGE-S04",
@@ -622,6 +647,6 @@
   "label": "Eintracht Frankfurt to win most corners",
   "category": "corners",
   "probability": 0.773,
-  "savedAt": "2027-01-02T14:24:59.624Z"
+  "savedAt": "2027-01-02T19:38:54.010Z"
  }
 ]

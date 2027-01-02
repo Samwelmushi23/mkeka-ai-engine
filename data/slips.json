@@ -8,7 +8,7 @@
   "probability": 0.681,
   "fairOdds": 1.47,
   "firstKickoff": "2027-01-03T16:30:00.000Z",
-  "savedAt": "2027-01-02T14:24:59.624Z",
+  "savedAt": "2027-01-02T19:38:54.010Z",
   "status": "pending",
   "legs": [
    {
@@ -50,7 +50,7 @@
   "probability": 0.362,
   "fairOdds": 2.76,
   "firstKickoff": "2027-01-03T15:15:00.000Z",
-  "savedAt": "2027-01-02T14:24:59.624Z",
+  "savedAt": "2027-01-02T19:38:54.010Z",
   "status": "pending",
   "legs": [
    {
@@ -120,7 +120,7 @@
   "probability": 0.172,
   "fairOdds": 5.81,
   "firstKickoff": "2027-01-03T11:30:00.000Z",
-  "savedAt": "2027-01-02T14:24:59.624Z",
+  "savedAt": "2027-01-02T19:38:54.010Z",
   "status": "pending",
   "legs": [
    {
@@ -219,7 +219,7 @@
   "fairOdds": 1.48,
   "firstKickoff": "2027-01-02T15:00:00.000Z",
   "savedAt": "2027-01-02T14:24:59.624Z",
-  "status": "pending",
+  "status": "won",
   "legs": [
    {
     "matchId": "PL-2026-ARS-IPS",
@@ -233,7 +233,11 @@
     "label": "Arsenal to win",
     "labelSw": "Arsenal kushinda",
     "probability": 0.827,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 2,
+     "away": 0
+    }
    },
    {
     "matchId": "L1-2026-B29-MAR",
@@ -247,7 +251,11 @@
     "label": "Brest under 6.5 corners",
     "labelSw": "Brest kona chini ya 6.5",
     "probability": 0.819,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 2,
+     "away": 1
+    }
    }
   ]
  },
@@ -261,7 +269,7 @@
   "fairOdds": 3.06,
   "firstKickoff": "2027-01-02T12:30:00.000Z",
   "savedAt": "2027-01-02T06:51:44.495Z",
-  "status": "pending",
+  "status": "won",
   "legs": [
    {
     "matchId": "PL-2026-BHA-MUN",
@@ -293,7 +301,11 @@
     "label": "Atlético Madrid win or draw",
     "labelSw": "Atlético Madrid kushinda au sare",
     "probability": 0.736,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 1,
+     "away": 2
+    }
    },
    {
     "matchId": "PL-2026-ARS-IPS",
@@ -307,7 +319,11 @@
     "label": "Arsenal to win",
     "labelSw": "Arsenal kushinda",
     "probability": 0.827,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 2,
+     "away": 0
+    }
    },
    {
     "matchId": "PL-2026-LIV-COV",
@@ -321,7 +337,11 @@
     "label": "Liverpool to win & over 1.5 goals",
     "labelSw": "Liverpool kushinda na magoli zaidi ya 1.5",
     "probability": 0.712,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 2,
+     "away": 1
+    }
    }
   ]
  },
@@ -367,7 +387,11 @@
     "label": "Atlético Madrid win or draw",
     "labelSw": "Atlético Madrid kushinda au sare",
     "probability": 0.736,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 1,
+     "away": 2
+    }
    },
    {
     "matchId": "PL-2026-ARS-IPS",
@@ -381,7 +405,11 @@
     "label": "Arsenal to win",
     "labelSw": "Arsenal kushinda",
     "probability": 0.827,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 2,
+     "away": 0
+    }
    },
    {
     "matchId": "PL-2026-LIV-COV",
@@ -395,7 +423,11 @@
     "label": "Liverpool to win & over 1.5 goals",
     "labelSw": "Liverpool kushinda na magoli zaidi ya 1.5",
     "probability": 0.712,
-    "won": null
+    "won": true,
+    "result": {
+     "home": 2,
+     "away": 1
+    }
    },
    {
     "matchId": "SA-2026-MON-MIL",

@@ -1,5 +1,215 @@
 [
  {
+  "id": "2027-01-03-safe",
+  "date": "2027-01-03",
+  "type": "safe",
+  "title": "Safe",
+  "titleSw": "Salama",
+  "probability": 0.681,
+  "fairOdds": 1.47,
+  "firstKickoff": "2027-01-03T16:30:00.000Z",
+  "savedAt": "2027-01-02T03:32:56.686Z",
+  "status": "pending",
+  "legs": [
+   {
+    "matchId": "PL-2026-MCI-TOT",
+    "league": "Premier League",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/382.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/367.png",
+    "kickoff": "2027-01-03T16:30:00.000Z",
+    "key": "DC:1X",
+    "label": "Manchester City win or draw",
+    "labelSw": "Manchester City kushinda au sare",
+    "probability": 0.819,
+    "won": null
+   },
+   {
+    "matchId": "SA-2026-PAR-NAP",
+    "league": "Serie A",
+    "home": "Parma",
+    "away": "Napoli",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/115.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/114.png",
+    "kickoff": "2027-01-03T17:00:00.000Z",
+    "key": "DC:X2",
+    "label": "Napoli win or draw",
+    "labelSw": "Napoli kushinda au sare",
+    "probability": 0.831,
+    "won": null
+   }
+  ]
+ },
+ {
+  "id": "2027-01-03-medium",
+  "date": "2027-01-03",
+  "type": "medium",
+  "title": "Medium",
+  "titleSw": "Wastani",
+  "probability": 0.362,
+  "fairOdds": 2.76,
+  "firstKickoff": "2027-01-03T15:15:00.000Z",
+  "savedAt": "2027-01-02T03:32:56.686Z",
+  "status": "pending",
+  "legs": [
+   {
+    "matchId": "LL-2026-RMA-GET",
+    "league": "La Liga",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/86.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/2922.png",
+    "kickoff": "2027-01-03T15:15:00.000Z",
+    "key": "1X2:H",
+    "label": "Real Madrid to win",
+    "labelSw": "Real Madrid kushinda",
+    "probability": 0.754,
+    "won": null
+   },
+   {
+    "matchId": "PL-2026-MCI-TOT",
+    "league": "Premier League",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/382.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/367.png",
+    "kickoff": "2027-01-03T16:30:00.000Z",
+    "key": "DC:1X",
+    "label": "Manchester City win or draw",
+    "labelSw": "Manchester City kushinda au sare",
+    "probability": 0.819,
+    "won": null
+   },
+   {
+    "matchId": "L1-2026-RCL-PSG",
+    "league": "Ligue 1",
+    "home": "Lens",
+    "away": "Paris Saint-Germain",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/175.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/160.png",
+    "kickoff": "2027-01-03T19:45:00.000Z",
+    "key": "DC:X2",
+    "label": "Paris Saint-Germain win or draw",
+    "labelSw": "Paris Saint-Germain kushinda au sare",
+    "probability": 0.72,
+    "won": null
+   },
+   {
+    "matchId": "SA-2026-BOL-JUV",
+    "league": "Serie A",
+    "home": "Bologna",
+    "away": "Juventus",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/107.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/111.png",
+    "kickoff": "2027-01-03T19:45:00.000Z",
+    "key": "ST:H:5.5:U",
+    "label": "Bologna under 5.5 shots on target",
+    "labelSw": "Bologna mashuti yaliyolenga goli chini ya 5.5",
+    "probability": 0.814,
+    "won": null
+   }
+  ]
+ },
+ {
+  "id": "2027-01-03-bold",
+  "date": "2027-01-03",
+  "type": "bold",
+  "title": "Bold",
+  "titleSw": "Jasiri",
+  "probability": 0.172,
+  "fairOdds": 5.8,
+  "firstKickoff": "2027-01-03T11:30:00.000Z",
+  "savedAt": "2027-01-02T03:32:56.686Z",
+  "status": "pending",
+  "legs": [
+   {
+    "matchId": "SA-2026-INT-SAS",
+    "league": "Serie A",
+    "home": "Inter Milan",
+    "away": "Sassuolo",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/110.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/3997.png",
+    "kickoff": "2027-01-03T11:30:00.000Z",
+    "key": "CB:H:O1.5",
+    "label": "Inter Milan to win & over 1.5 goals",
+    "labelSw": "Inter Milan kushinda na magoli zaidi ya 1.5",
+    "probability": 0.738,
+    "won": null
+   },
+   {
+    "matchId": "PL-2026-CHE-NEW",
+    "league": "Premier League",
+    "home": "Chelsea",
+    "away": "Newcastle United",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/363.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/361.png",
+    "kickoff": "2027-01-03T14:00:00.000Z",
+    "key": "K:4.5:O",
+    "label": "Over 4.5 cards",
+    "labelSw": "Kadi zaidi ya 4.5",
+    "probability": 0.645,
+    "won": null
+   },
+   {
+    "matchId": "LL-2026-RMA-GET",
+    "league": "La Liga",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/86.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/2922.png",
+    "kickoff": "2027-01-03T15:15:00.000Z",
+    "key": "1X2:H",
+    "label": "Real Madrid to win",
+    "labelSw": "Real Madrid kushinda",
+    "probability": 0.754,
+    "won": null
+   },
+   {
+    "matchId": "PL-2026-MCI-TOT",
+    "league": "Premier League",
+    "home": "Manchester City",
+    "away": "Tottenham",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/382.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/367.png",
+    "kickoff": "2027-01-03T16:30:00.000Z",
+    "key": "DC:1X",
+    "label": "Manchester City win or draw",
+    "labelSw": "Manchester City kushinda au sare",
+    "probability": 0.819,
+    "won": null
+   },
+   {
+    "matchId": "L1-2026-RCL-PSG",
+    "league": "Ligue 1",
+    "home": "Lens",
+    "away": "Paris Saint-Germain",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/175.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/160.png",
+    "kickoff": "2027-01-03T19:45:00.000Z",
+    "key": "DC:X2",
+    "label": "Paris Saint-Germain win or draw",
+    "labelSw": "Paris Saint-Germain kushinda au sare",
+    "probability": 0.72,
+    "won": null
+   },
+   {
+    "matchId": "SA-2026-BOL-JUV",
+    "league": "Serie A",
+    "home": "Bologna",
+    "away": "Juventus",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/107.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/111.png",
+    "kickoff": "2027-01-03T19:45:00.000Z",
+    "key": "ST:H:5.5:U",
+    "label": "Bologna under 5.5 shots on target",
+    "labelSw": "Bologna mashuti yaliyolenga goli chini ya 5.5",
+    "probability": 0.814,
+    "won": null
+   }
+  ]
+ },
+ {
   "id": "2027-01-02-safe",
   "date": "2027-01-02",
   "type": "safe",
@@ -8,7 +218,7 @@
   "probability": 0.677,
   "fairOdds": 1.48,
   "firstKickoff": "2027-01-02T15:00:00.000Z",
-  "savedAt": "2027-01-01T23:05:42.633Z",
+  "savedAt": "2027-01-02T03:32:56.686Z",
   "status": "pending",
   "legs": [
    {
@@ -50,7 +260,7 @@
   "probability": 0.326,
   "fairOdds": 3.06,
   "firstKickoff": "2027-01-02T12:30:00.000Z",
-  "savedAt": "2027-01-01T23:05:42.633Z",
+  "savedAt": "2027-01-02T03:32:56.686Z",
   "status": "pending",
   "legs": [
    {
@@ -120,7 +330,7 @@
   "probability": 0.158,
   "fairOdds": 6.32,
   "firstKickoff": "2027-01-02T12:30:00.000Z",
-  "savedAt": "2027-01-01T23:05:42.633Z",
+  "savedAt": "2027-01-02T03:32:56.686Z",
   "status": "pending",
   "legs": [
    {
